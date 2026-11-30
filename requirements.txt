@@ -1,0 +1,3 @@
+eth-account==0.14.0
+hexbytes==2.0.0
+web3==8.0.0
